@@ -8,6 +8,9 @@ import type { ServicePageData } from "@/src/components/site/ServicePageParts";
 
 const d: ServicePageData = {
   slug: "sruby",
+  articleLinks: [
+    { href: "/stati/srub-bani-pod-klyuch", label: "Сруб бани под ключ: как выбрать и цена" },
+  ],
   eyebrow: "Срубы ручной рубки",
   h1: "Срубы бань и домов ручной рубки в Полоцке — русская и канадская чаша",
   title: "Срубы ручной рубки в Полоцке — баня от 7000 BYN, цена под ключ",

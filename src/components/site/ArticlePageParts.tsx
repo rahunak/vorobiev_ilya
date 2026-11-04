@@ -35,6 +35,9 @@ const dateISO = (d: ArticleData, field: "publishedAt" | "updatedAt") =>
   `${d[field]}T09:00:00+03:00`;
 
 export function articleMetadata(d: ArticleData): Metadata {
+  // OG-превью статьи: ogImage → heroImage → общий og_image (каскад)
+  const ogImage = d.ogImage ?? d.heroImage ?? OG_IMAGE_PATH;
+  const isHero = ogImage === d.ogImage || ogImage === d.heroImage;
   return {
     title: d.title,
     description: d.description,
@@ -50,12 +53,14 @@ export function articleMetadata(d: ArticleData): Metadata {
       publishedTime: dateISO(d, "publishedAt"),
       modifiedTime: dateISO(d, "updatedAt"),
       images: [
-        {
-          url: d.ogImage ?? OG_IMAGE_PATH,
-          width: OG_IMAGE_WIDTH,
-          height: OG_IMAGE_HEIGHT,
-          alt: d.heroAlt,
-        },
+        isHero
+          ? { url: ogImage, alt: d.heroAlt }
+          : {
+              url: ogImage,
+              width: OG_IMAGE_WIDTH,
+              height: OG_IMAGE_HEIGHT,
+              alt: d.heroAlt,
+            },
       ],
     },
   };
@@ -78,7 +83,7 @@ export function articleJsonLd(d: ArticleData) {
       "@type": "WebPage",
       "@id": `${SITE_URL}/stati/${d.slug}`,
     },
-    image: [`${SITE_URL}${d.ogImage ?? OG_IMAGE_PATH}`],
+    image: [`${SITE_URL}${d.ogImage ?? d.heroImage ?? OG_IMAGE_PATH}`],
   };
   const breadcrumbs = {
     "@context": "https://schema.org",

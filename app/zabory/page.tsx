@@ -11,6 +11,7 @@ const d: ServicePageData = {
   articleLinks: [
     { href: "/stati/zabor-iz-profnastila", label: "Забор из профнастила: схема и цена под ключ" },
     { href: "/stati/otmostka-vokrug-doma", label: "Отмостка вокруг дома: технология и цена" },
+    { href: "/stati/trotuarnaya-plitka-ukladka", label: "Тротуарная плитка: укладка и цена" },
   ],
   eyebrow: "Заборы и ворота",
   h1: "Заборы под ключ в Полоцке и Новополоцке — профлист, металлопрофиль, ворота",

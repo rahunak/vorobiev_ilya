@@ -10,6 +10,7 @@ const d: ServicePageData = {
   slug: "santehnika",
   articleLinks: [
     { href: "/stati/teplyj-pol-vodyanoj-ili-elektrichesky", label: "Тёплый пол: водяной или электрический" },
+    { href: "/stati/zamena-trub-santehnika", label: "Замена труб: стояки, точки и цена" },
   ],
   eyebrow: "Сантехнические работы",
   h1: "Сантехник в Полоцке и Новополоцке — вызов на дом, монтаж под ключ",

@@ -91,6 +91,9 @@ export interface ServicePageData {
 /* ------------------------------------------------------------------ meta */
 
 export function serviceMetadata(d: ServicePageData): Metadata {
+  // OG-превью услуги: уникальный hero-кадр instead общего og_image
+  const ogImage = d.heroImage || OG_IMAGE_PATH;
+  const isHero = ogImage === d.heroImage;
   return {
     title: d.title,
     description: d.description,
@@ -104,12 +107,14 @@ export function serviceMetadata(d: ServicePageData): Metadata {
       url: `${SITE_URL}/${d.slug}`,
       siteName: SITE_NAME,
       images: [
-        {
-          url: OG_IMAGE_PATH,
-          width: OG_IMAGE_WIDTH,
-          height: OG_IMAGE_HEIGHT,
-          alt: d.heroAlt,
-        },
+        isHero
+          ? { url: ogImage, alt: d.heroAlt }
+          : {
+              url: ogImage,
+              width: OG_IMAGE_WIDTH,
+              height: OG_IMAGE_HEIGHT,
+              alt: d.heroAlt,
+            },
       ],
     },
   };

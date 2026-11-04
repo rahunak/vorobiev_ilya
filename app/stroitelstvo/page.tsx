@@ -10,6 +10,8 @@ const d: ServicePageData = {
   slug: "stroitelstvo",
   articleLinks: [
     { href: "/stati/otmostka-vokrug-doma", label: "Отмостка вокруг дома: технология и цена" },
+    { href: "/stati/dom-pod-kluch-etapy", label: "Дом под ключ: этапы и цена" },
+    { href: "/stati/fasad-uteplenie-dom", label: "Утепление и отделка фасада" },
   ],
   eyebrow: "Строительство домов и гаражей",
   h1: "Строительство домов и гаражей под ключ в Полоцке и Новополоцке",

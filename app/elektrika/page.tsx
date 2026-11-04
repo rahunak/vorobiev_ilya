@@ -10,6 +10,7 @@ const d: ServicePageData = {
   slug: "elektrika",
   articleLinks: [
     { href: "/stati/teplyj-pol-vodyanoj-ili-elektrichesky", label: "Тёплый пол: водяной или электрический" },
+    { href: "/stati/zamena-elektroprovodki", label: "Замена электропроводки: этапы и цена" },
   ],
   eyebrow: "Электромонтажные работы",
   h1: "Электрик в Полоцке и Новополоцке — проводка, щиты, светильники",

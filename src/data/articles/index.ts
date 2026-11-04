@@ -5,6 +5,12 @@ import { teplyjPol } from "./teplyj-pol";
 import { xrushevka } from "./xrushevka";
 import { zaborProfnastil } from "./zabor-profnastil";
 import { poklejkaOboev } from "./poklejka-oboev";
+import { srubBani } from "./srub-bani";
+import { trotuarnayaPlitka } from "./trotuarnaya-plitka";
+import { zamenaElektra } from "./zamena-elektroprovodki";
+import { zamenaTrub } from "./zamena-trub-santehnika";
+import { fasadUteplenie } from "./fasad-uteplenie";
+import { domPodKluch } from "./dom-pod-kluch-etapy";
 
 export type { ArticleData, ArticleTable, ArticleSection, ArticleLinkRef } from "./types";
 
@@ -19,6 +25,12 @@ export const ARTICLES: ArticleData[] = [
   xrushevka,
   zaborProfnastil,
   poklejkaOboev,
+  srubBani,
+  trotuarnayaPlitka,
+  zamenaElektra,
+  zamenaTrub,
+  fasadUteplenie,
+  domPodKluch,
 ];
 
 export function getArticle(slug: string): ArticleData | undefined {

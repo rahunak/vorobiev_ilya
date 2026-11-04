@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/remont-vannoj", priority: 0.9, image: "/images/hero-remont-vannoj.jpg" },
     { path: "/sruby", priority: 0.9, image: "/images/hero-sruby.jpg" },
     { path: "/zabory", priority: 0.9, image: "/images/hero-zabory.jpg" },
+    { path: "/blagoustrojstvo", priority: 0.9, image: "/images/hero-zabory.jpg" },
     { path: "/stroitelstvo", priority: 0.9, image: "/images/hero-stroitelstvo.jpg" },
     { path: "/santehnika", priority: 0.8, image: "/images/hero-santehnika.jpg" },
     { path: "/elektrika", priority: 0.8, image: "/images/hero-elektrika.jpg" },

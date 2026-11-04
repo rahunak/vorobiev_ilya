@@ -21,5 +21,6 @@ export const SERVICE_LINKS = [
   { href: "/stroitelstvo", label: "Строительство домов и гаражей" },
   { href: "/sruby", label: "Срубы ручной рубки" },
   { href: "/zabory", label: "Заборы под ключ" },
+  { href: "/blagoustrojstvo", label: "Благоустройство: тротуарная плитка" },
   { href: "/demontazh", label: "Демонтажные работы" },
 ] as const;

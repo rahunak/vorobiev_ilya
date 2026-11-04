@@ -21,6 +21,7 @@ import {
   ArrowRight,
   Trees,
   Fence,
+  Layers,
 } from "lucide-react";
 
 import { Button } from "@/src/components/ui/button";
@@ -89,6 +90,12 @@ const services = [
     title: "Заборы под ключ",
     text: "Профлист, металлопрофиль, 3D-секции, ворота и калитки. Цена за метр — в договоре.",
     href: "/zabory",
+  },
+  {
+    icon: Layers,
+    title: "Тротуарная плитка и благоустройство",
+    text: "Укладка плитки — 45 BYN/м², отмостка и бордюры. Пирог: геотекстиль, щебень, уклоны.",
+    href: "/blagoustrojstvo",
   },
   {
     icon: Home,

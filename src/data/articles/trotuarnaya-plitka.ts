@@ -120,7 +120,8 @@ export const trotuarnayaPlitka: ArticleData = {
     },
   ],
   related: [
-    { href: "/zabory", label: "Услуги: заборы, ворота и благоустройство" },
+    { href: "/blagoustrojstvo", label: "Услуги: благоустройство и тротуарная плитка" },
+    { href: "/zabory", label: "Услуги: заборы, ворота" },
     { href: "/stati/otmostka-vokrug-doma", label: "Отмостка вокруг дома" },
     { href: "/stroitelstvo", label: "Строительство домов и гаражей" },
   ],

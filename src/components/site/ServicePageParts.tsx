@@ -91,7 +91,7 @@ export interface ServicePageData {
 /* ------------------------------------------------------------------ meta */
 
 export function serviceMetadata(d: ServicePageData): Metadata {
-  // OG-превью услуги: уникальный hero-кадр instead общего og_image
+  // OG-превью услуги: уникальный hero-кадр вместо общего og_image
   const ogImage = d.heroImage || OG_IMAGE_PATH;
   const isHero = ogImage === d.heroImage;
   return {

@@ -442,6 +442,11 @@ export function ServiceFooter({ d }: { d: ServicePageData }) {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href="/stati" className="motion-link text-bronze-soft">
+                  Все статьи по ремонту →
+                </Link>
+              </li>
             </ul>
             <div className="hairline mt-10" />
           </>

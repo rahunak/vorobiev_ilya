@@ -44,7 +44,8 @@ export const metadata: Metadata = {
   },
   title: {
     default: SITE_TITLE,
-    template: `%s — ${SITE_NAME}`,
+    // Домен в конце — уникальный и короткий брендовый суффикс для сниппета.
+    template: "%s — komfortremont.by",
     absolute: SITE_TITLE,
   },
   description: SITE_DESCRIPTION,
@@ -131,9 +132,12 @@ const structuredData = {
     latitude: "55.4879",
     longitude: "28.7619",
   },
+  // Гео-покрытие: два основных города + район и область (без выдуманных адресов офисов).
   areaServed: [
     { "@type": "City", name: "Полоцк" },
     { "@type": "City", name: "Новополоцк" },
+    { "@type": "AdministrativeArea", name: "Полоцкий район" },
+    { "@type": "AdministrativeArea", name: "Витебская область" },
     { "@type": "Country", name: "Беларусь" },
     { "@type": "Country", name: "Россия" },
   ],

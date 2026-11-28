@@ -422,6 +422,12 @@ export default function HomePage() {
             </span>
           </a>
           <div className="flex shrink-0 items-center gap-2">
+            <Link
+              href="/stati"
+              className="motion-link hidden text-sm font-medium hover:text-accent md:inline"
+            >
+              Статьи
+            </Link>
             <div className="hidden flex-col gap-1 lg:flex">
               <a
                 href={`tel:${PHONE_MTS_RAW}`}

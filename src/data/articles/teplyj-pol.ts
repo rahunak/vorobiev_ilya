@@ -26,7 +26,7 @@ export const teplyjPol: ArticleData = {
   heroAlt:
     "Монтаж тёплого пола в Полоцке — укладка контура и стяжка по маякам",
   publishedAt: "2026-10-27",
-  updatedAt: "2026-10-27",
+  updatedAt: "2026-11-28",
   serviceSlug: "santehnika",
   ctaService: "монтаж тёплого пола",
   sections: [

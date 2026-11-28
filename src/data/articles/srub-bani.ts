@@ -26,7 +26,7 @@ export const srubBani: ArticleData = {
   heroAlt:
     "Сруб бани под ключ в Полоцке — ручная рубка, венцы и межвенцовый утеплитель",
   publishedAt: "2026-11-04",
-  updatedAt: "2026-11-04",
+  updatedAt: "2026-11-28",
   serviceSlug: "sruby",
   ctaService: "сруб бани",
   sections: [

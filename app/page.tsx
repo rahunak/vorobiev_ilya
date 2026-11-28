@@ -47,6 +47,7 @@ import {
   VK,
 } from "@/src/lib/contact";
 import { ContactForm } from "@/src/components/site/ContactForm";
+import { SERVICE_GEO_TEXT } from "@/src/lib/site";
 
 const services = [
   {
@@ -741,7 +742,7 @@ export default function HomePage() {
                 {PHONE_MTS}
               </a>
               <p className="mt-1 text-sm text-chalk/60">
-                Полоцк, Новополоцк.
+                {SERVICE_GEO_TEXT}.
               </p>
               <p className="mt-1 text-sm text-chalk/60">
                 Выезд по всей Беларуси и России.

@@ -26,7 +26,7 @@ export const fasadUteplenie: ArticleData = {
   heroAlt:
     "Утепление и отделка фасада дома в Полоцке — сетка и декоративная штукатурка",
   publishedAt: "2026-11-04",
-  updatedAt: "2026-11-04",
+  updatedAt: "2026-11-28",
   serviceSlug: "stroitelstvo",
   ctaService: "утепление фасада",
   sections: [

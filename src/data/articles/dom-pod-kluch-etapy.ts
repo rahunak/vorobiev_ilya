@@ -26,7 +26,7 @@ export const domPodKluch: ArticleData = {
   heroAlt:
     "Строительство дома под ключ в Полоцке — коробка и кровля на этапе монтажа",
   publishedAt: "2026-11-04",
-  updatedAt: "2026-11-04",
+  updatedAt: "2026-11-28",
   serviceSlug: "stroitelstvo",
   ctaService: "строительство дома под ключ",
   sections: [

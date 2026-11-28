@@ -13,6 +13,8 @@ import {
   OG_IMAGE_PATH,
   OG_IMAGE_WIDTH,
   OG_IMAGE_HEIGHT,
+  SERVICE_CITIES,
+  SERVICE_AREAS,
 } from "@/src/lib/site";
 
 const manrope = Manrope({
@@ -132,14 +134,12 @@ const structuredData = {
     latitude: "55.4879",
     longitude: "28.7619",
   },
-  // Гео-покрытие: два основных города + район и область (без выдуманных адресов офисов).
+  // Гео-покрытие из единого списка SERVICE_CITIES/SERVICE_AREAS (см. src/lib/site.ts).
   areaServed: [
-    { "@type": "City", name: "Полоцк" },
-    { "@type": "City", name: "Новополоцк" },
-    { "@type": "AdministrativeArea", name: "Полоцкий район" },
-    { "@type": "AdministrativeArea", name: "Витебская область" },
-    { "@type": "Country", name: "Беларусь" },
-    { "@type": "Country", name: "Россия" },
+    ...SERVICE_CITIES.map((name) => ({ "@type": "City" as const, name })),
+    ...SERVICE_AREAS.map((name) => ({ "@type": "AdministrativeArea" as const, name })),
+    { "@type": "Country" as const, name: "Беларусь" },
+    { "@type": "Country" as const, name: "Россия" },
   ],
   openingHoursSpecification: [
     {

@@ -25,7 +25,7 @@ export const trotuarnayaPlitka: ArticleData = {
   heroAlt:
     "Укладка тротуарной плитки в Полоцке — площадка и дорожки после монтажа",
   publishedAt: "2026-11-04",
-  updatedAt: "2026-11-04",
+  updatedAt: "2026-11-28",
   serviceSlug: "zabory",
   ctaService: "укладка тротуарной плитки",
   sections: [

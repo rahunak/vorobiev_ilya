@@ -15,6 +15,24 @@ export const SITE_URL = normalizeUrl(
 
 export const SITE_NAME = "ИП Воробьев И.А. — ремонт и строительство";
 
+/**
+ * Гео-покрытие — единый источник для areaServed, футера и llms.txt.
+ * Новый город добавляется одной строкой в SERVICE_CITIES.
+ */
+export const SERVICE_CITIES = [
+  "Полоцк",
+  "Новополоцк",
+  "Дисна",
+  "Ветрино",
+  "Шумилино",
+  "Верхнедвинск",
+  "Ушачи",
+  "Миоры",
+  "Глубокое",
+];
+export const SERVICE_AREAS = ["Полоцкий район", "Витебская область"];
+export const SERVICE_GEO_TEXT = [...SERVICE_CITIES, ...SERVICE_AREAS].join(", ");
+
 // ~78 символов — ключи впереди («ремонт квартир», «строительство домов»),
 // город продублирован в «Полоцк/Новополоцк» для гео-запросов.
 export const SITE_TITLE =

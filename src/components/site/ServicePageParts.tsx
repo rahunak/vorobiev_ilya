@@ -33,6 +33,7 @@ import {
   OG_IMAGE_PATH,
   OG_IMAGE_WIDTH,
   OG_IMAGE_HEIGHT,
+  SERVICE_GEO_TEXT,
 } from "@/src/lib/site";
 import {
   PHONE_MTS,
@@ -512,7 +513,7 @@ export function ServiceFooter({ d }: { d: ServicePageData }) {
             >
               {PHONE_MTS}
             </a>
-            <p className="mt-3 text-sm text-chalk/60">Полоцк, Новополоцк.</p>
+            <p className="mt-3 text-sm text-chalk/60">{SERVICE_GEO_TEXT}.</p>
             <p className="mt-1 text-sm text-chalk/60">
               <a
                 href={INSTAGRAM}

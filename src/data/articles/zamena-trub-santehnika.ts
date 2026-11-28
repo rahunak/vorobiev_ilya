@@ -26,7 +26,7 @@ export const zamenaTrub: ArticleData = {
   heroAlt:
     "Замена труб в квартире в Полоцке — разводка водопровода и канализации",
   publishedAt: "2026-11-04",
-  updatedAt: "2026-11-04",
+  updatedAt: "2026-11-28",
   serviceSlug: "santehnika",
   ctaService: "замена труб",
   sections: [

@@ -77,7 +77,14 @@ export function articleJsonLd(d: ArticleData) {
     datePublished: dateISO(d, "publishedAt"),
     dateModified: dateISO(d, "updatedAt"),
     inLanguage: "ru-RU",
-    author: { "@type": "Organization", name: COMPANY_SHORT, url: SITE_URL },
+    // Автор — конкретный ИП, а не организация: сигнал E-E-A-T для Google.
+    author: {
+      "@type": "Person",
+      name: "Воробьев Илья Александрович",
+      jobTitle: "Индивидуальный предприниматель",
+      worksFor: { "@type": "Organization", name: COMPANY_SHORT, url: SITE_URL },
+      url: SITE_URL,
+    },
     publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
     mainEntityOfPage: {
       "@type": "WebPage",

@@ -9,11 +9,24 @@ export interface ArticleLinkRef {
   label: string;
 }
 
+export interface ArticleGalleryImage {
+  src: string;
+  alt: string;
+}
+
+/** Пара фото «до/после» из портфолио — только для реальных объектов. */
+export interface ArticleGallery {
+  before: ArticleGalleryImage;
+  after: ArticleGalleryImage;
+  caption?: string;
+}
+
 export interface ArticleSection {
   h2: string;
   paragraphs?: string[];
   bullets?: string[];
   table?: ArticleTable;
+  gallery?: ArticleGallery;
   note?: string;
   /** Перелинковка со страницей услуги или другой статьёй. */
   link?: ArticleLinkRef;

@@ -250,6 +250,38 @@ export function ArticleBody({ d }: { d: ArticleData }) {
                 </ul>
               )}
               {s.table && <SectionTable table={s.table} />}
+              {s.gallery && (
+                <figure>
+                  <div className="grid grid-cols-2 gap-3">
+                    {(
+                      [
+                        ["До", s.gallery.before],
+                        ["После", s.gallery.after],
+                      ] as const
+                    ).map(([label, img]) => (
+                      <div key={label}>
+                        <div className="relative aspect-[4/3] overflow-hidden bg-secondary">
+                          <Image
+                            src={img.src}
+                            alt={img.alt}
+                            fill
+                            sizes="(max-width: 640px) 45vw, 360px"
+                            className="object-cover"
+                          />
+                        </div>
+                        <p className="mt-2 text-xs tracking-wide text-muted-foreground uppercase">
+                          {label}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                  {s.gallery.caption && (
+                    <figcaption className="mt-3 text-xs text-muted-foreground">
+                      {s.gallery.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
               {s.note && (
                 <p className="border-l-2 border-bronze bg-secondary/60 p-4 text-sm text-foreground/80">
                   {s.note}

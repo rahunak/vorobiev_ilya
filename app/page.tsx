@@ -731,7 +731,7 @@ export default function HomePage() {
       {/* CONTACTS + FOOTER */}
       <footer id="contacts" className="bg-ink text-chalk">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-          <div className="grid gap-10 md:grid-cols-3">
+          <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
             <div>
               <p className="eyebrow text-bronze-soft">Контакты</p>
               <a
@@ -747,6 +747,26 @@ export default function HomePage() {
               <p className="mt-1 text-sm text-chalk/60">
                 Выезд по всей Беларуси и России.
               </p>
+            </div>
+            <div>
+              <p className="eyebrow text-bronze-soft">Услуги</p>
+              <ul className="mt-4 space-y-2 text-sm">
+                {[
+                  ["/remont-pod-klyuch", "Ремонт под ключ"],
+                  ["/remont-vannoj", "Ремонт ванной"],
+                  ["/otdelka", "Отделка"],
+                  ["/elektrika", "Электрика"],
+                  ["/santehnika", "Сантехника"],
+                  ["/stroitelstvo", "Строительство домов"],
+                  ["/zabory", "Заборы"],
+                ].map(([href, label]) => (
+                  <li key={href}>
+                    <Link href={href} className="motion-link hover:text-bronze-soft">
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div>
               <p className="eyebrow text-bronze-soft">Мессенджеры</p>
@@ -786,6 +806,48 @@ export default function HomePage() {
                   <a href={`tel:${PHONE_MTS_RAW}`} className="motion-link hover:text-bronze-soft">
                     Позвонить (МТС)
                   </a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p className="eyebrow text-bronze-soft">Статьи</p>
+              <ul className="mt-4 space-y-2 text-sm">
+                <li>
+                  <Link href="/stati" className="motion-link hover:text-bronze-soft">
+                    Все статьи по ремонту →
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/stati/remont-vannoj-v-hrushchevke"
+                    className="motion-link hover:text-bronze-soft"
+                  >
+                    Ванная в хрущёвке
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/stati/poklejka-oboev"
+                    className="motion-link hover:text-bronze-soft"
+                  >
+                    Поклейка обоев
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/stati/otmostka-vokrug-doma"
+                    className="motion-link hover:text-bronze-soft"
+                  >
+                    Отмостка вокруг дома
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/stati/shtukaturka-sten-po-mayakam"
+                    className="motion-link hover:text-bronze-soft"
+                  >
+                    Штукатурка по маякам
+                  </Link>
                 </li>
               </ul>
             </div>
